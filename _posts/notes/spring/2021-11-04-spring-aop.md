@@ -1,3 +1,9 @@
+---
+title: "AOP Concepts"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 AOP (Aspect-Oriented Programming) is often referred to as a tool for implementing crosscutting concerns.
 
 The term *crosscutting concerns* refers to logic in an application that cannot be decomposed from the rest of the application and may result in code duplication and tight coupling. Logging and security are typical examples of crosscutting concerns.

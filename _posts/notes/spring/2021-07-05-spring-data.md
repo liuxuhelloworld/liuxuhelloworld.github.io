@@ -1,3 +1,9 @@
+---
+title: "Spring Data"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 # Spring Data
 Spring Data主要处理data persistence with a variety of different database types，包含很多子项目，比如：
 - Spring Data JPA: JPA persistence against a relational database

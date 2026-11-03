@@ -1,3 +1,9 @@
+---
+title: "protected mode"
+categories: ["读书笔记", "Redis (Remote Dictionary Server)"]
+tags: ["redis"]
+---
+
 By default Redis binds to all the interfaces and has no authentication at all.
 
 1. Make sure the port Redis uses to listen for connections (by default 6379 and additionally 16379 if you run Redis in cluster mode, plus 26379 for Sentinel) is firewalled, so that it's not possible to contact Redis from the outside world.

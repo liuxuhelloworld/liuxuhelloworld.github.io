@@ -1,3 +1,9 @@
+---
+title: "What is microservice?"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 # What is microservice?
 Microservice is small, independent applications that work together to provide the functionality of a compelte application. It is a way of factoring an application into small-scale, miniature applications that are independently developed and deployed.
 

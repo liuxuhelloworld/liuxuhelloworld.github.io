@@ -1,3 +1,9 @@
+---
+title: "Spring Boot DevTools"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 Spring Boot applications tend to bring everything they need with them and don't need to be deployed to some application server.
 
 # Spring Boot DevTools

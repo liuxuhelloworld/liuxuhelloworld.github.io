@@ -1,3 +1,9 @@
+---
+title: "batching"
+categories: ["读书笔记", "Kafka"]
+tags: ["kafka"]
+---
+
 Once poor disk access patterns have been eliminated, there are two common causes of inefficiency in this type of system: too many small I/O operations, and excessive byte copying.
 
 ## batching

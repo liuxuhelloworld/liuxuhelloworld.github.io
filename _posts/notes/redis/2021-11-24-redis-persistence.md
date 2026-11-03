@@ -1,3 +1,9 @@
+---
+title: "RDB (Redis Database)"
+categories: ["读书笔记", "Redis (Remote Dictionary Server)"]
+tags: ["redis"]
+---
+
 Persistence refers to the writing of data to durable storage, such as a solid-state disk (SSD).
 
 # RDB (Redis Database)

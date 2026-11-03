@@ -1,7 +1,8 @@
 ---
 title: Introduction
+categories: ["读书笔记", "AI, A Guide for Thinking Humans"]
+tags: ["ai"]
 ---
-
 # The Dartmouth Summer
 Most people in articifial intelligence trace the field's official founding to a small workshop in 1956 at Dartmouth College organized by a young mathematician named John McCarthy. The term artificial intelligence was McCarthy's invention.
 

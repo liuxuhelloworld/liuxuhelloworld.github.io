@@ -1,3 +1,9 @@
+---
+title: "Key Expiration"
+categories: ["读书笔记", "Redis (Remote Dictionary Server)"]
+tags: ["redis"]
+---
+
 Redis keys are binary safe, this means that you can use any binary sequence as key, from a string like "foo" to the content of a JPEG file. The empty string is also a valid key. The maximum allowed key size is 512 MB.
 
 A few rules:

@@ -1,7 +1,8 @@
 ---
 title: Intruduction
+categories: ["读书笔记", "AI, A Modern Approach"]
+tags: ["ai"]
 ---
-
 # What is AI?
 human vs rational? thought vs behavior?
 - acting humanly, the Turing test approach

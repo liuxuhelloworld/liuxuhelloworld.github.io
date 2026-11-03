@@ -1,7 +1,8 @@
 ---
 title: Looking and Seeing
+categories: ["读书笔记", "AI, A Guide for Thinking Humans"]
+tags: ["ai"]
 ---
-
 Vision, both looking and seeing, turns out to be one of the hardest of all "easy" things.
 
 Convolutional neural networks (ConvNets) are the driving force behind today's deep-learning revolution in computer vision, and in other areas as well.

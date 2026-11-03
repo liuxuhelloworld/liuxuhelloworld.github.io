@@ -1,7 +1,8 @@
 ---
 title: Deployment
+categories: ["读书笔记", "Microservices Patterns"]
+tags: ["microservices"]
 ---
-
 Deployment is a combination of two interrelated concepts: process and architecture. The deployment process consists of the steps that must be performed by people, developers and operations, in order to get software into production. The deployment architecture defines the structure of the environment in which that software runs.
 
 ![deployment history](/assets/images/microservices_patterns/deployment-history.jpeg)

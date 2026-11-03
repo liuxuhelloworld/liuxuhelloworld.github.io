@@ -1,7 +1,8 @@
 ---
 title: Refactoring to Microservices
+categories: ["读书笔记", "Microservices Patterns"]
+tags: ["microservices"]
 ---
-
 Application modernization is the process of converting a legacy application to one having a modern architecture and technology stack.
 
 A big bang rewrite is when you develop a new application from scratch. Although starting from scratch and leaving the legacy code base behind sounds appealing, it's extremely risky and will likely end in failure.

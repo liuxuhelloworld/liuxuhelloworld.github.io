@@ -1,3 +1,9 @@
+---
+title: "如何使用Spring Security?"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 # 如何使用Spring Security?
 <artifactId>spring-boot-starter-security</artifactId>
 

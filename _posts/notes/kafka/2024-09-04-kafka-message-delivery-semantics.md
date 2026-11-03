@@ -1,3 +1,9 @@
+---
+title: "producer"
+categories: ["读书笔记", "Kafka"]
+tags: ["kafka"]
+---
+
 There are multiple possible message delivery guarantees that could be provided:
 - at most once, messages may be lost but are never redelivered
 - at least once, messages are never lost but may be redelivered

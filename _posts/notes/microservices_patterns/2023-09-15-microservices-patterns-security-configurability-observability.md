@@ -1,7 +1,8 @@
 ---
 title: Security, Configurability, Observability
+categories: ["读书笔记", "Microservices Patterns"]
+tags: ["microservices"]
 ---
-
 # Security
 An application developer is primarily responsible for implementing four different aspects of security:
 - authentication, verifying the identity of the application or human that's attempting to access the application. For example, an application typically verifies a principal's credentials, such as a user ID and password or an application's API key and secret

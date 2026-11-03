@@ -1,3 +1,9 @@
+---
+title: "What is Spring Integration?"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 # What is Spring Integration?
 Spring Integration is a ready-to-use implementation of many of the integration patterns that are catalogued in Enterprise Integration Patterns. Each pattern is implemented as a component through which messages ferry data in a pipeline. Using Spring configuration, you can assemble these components into a pipeline through which data flows. 
 

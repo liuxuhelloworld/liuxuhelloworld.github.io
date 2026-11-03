@@ -1,3 +1,9 @@
+---
+title: "Threading and Hardware"
+categories: ["读书笔记", "Java Performance"]
+tags: ["java"]
+---
+
 # Threading and Hardware
 Threading at the software level allows us to take advantage of a machine's multiple cores and hyper-threads. From a Java perspective, we will consider the hyper-threads as actual CPUs and tune our application running on a four-core, eight hyper-thread machine as if it had eight CPUs. But from a measurement perspective, we should be expecting only a five-to-six times improvement compared to a single core.
 

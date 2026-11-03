@@ -1,7 +1,8 @@
 ---
 title: Intelligent Agents
+categories: ["读书笔记", "AI, A Modern Approach"]
+tags: ["ai"]
 ---
-
 An **agent** is anything that can be viewed as perceiving its **environment** through **sensors** and acting upon that environment through **actuators**.
 
 An agent's **percept sequence** is the complete history of everything the agent has ever perceived. In general, an agent's choice of action at any given instant can depend on its built-in knowledge and on the entire percept sequence observed to date, but not on anything it hasn't perceived. Mathematicelly speaking, we say that an agent's behavior is described by the **agent function** that maps any given percept sequence to an action.

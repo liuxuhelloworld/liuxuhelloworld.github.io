@@ -1,3 +1,9 @@
+---
+title: "Imperative Programming vs Reactive Programming"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 # Imperative Programming vs Reactive Programming
 Imperative programming is simple: you write code as a list of instructions to be followed, one at a time, in the order that they're encountered. A task is performed and the program waits for it to complete before moving to the next task. At each step along the way, the data that's to be processed must be fully available so that it can be processed as a whole. While a task is being performed, and especially if it's an I/O task such as writing data to a database or fetching data from a remote server, the thread that invoked that task is blocked, unable to do anything else until the task completes. Many programming languages, including Java, support concurrent programming. But managing concurrency in multiple threads is challenging. More threads mean more complexity.
 

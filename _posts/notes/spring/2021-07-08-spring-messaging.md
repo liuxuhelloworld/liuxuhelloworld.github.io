@@ -1,3 +1,9 @@
+---
+title: "Asynchronous Messaging"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 # Asynchronous Messaging
 asynchronous messaging is a way of indirectly sending messages from one application to another without waiting for a response.
 

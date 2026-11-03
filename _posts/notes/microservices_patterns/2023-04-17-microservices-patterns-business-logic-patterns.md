@@ -1,7 +1,8 @@
 ---
 title: Business Logic Patterns
+categories: ["读书笔记", "Microservices Patterns"]
+tags: ["microservices"]
 ---
-
 Developing complex business logic is always challenging. Developing complex business logic is even more challenging in a microservice architecture where the business logic is spread over multiple services.
 
 # Procedural Transaction Script Pattern

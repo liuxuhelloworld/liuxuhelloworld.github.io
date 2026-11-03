@@ -1,3 +1,9 @@
+---
+title: "Kafka Persistence"
+categories: ["读书笔记", "Kafka"]
+tags: ["kafka"]
+---
+
 Kafka relies heavily on the filesystem for storing and caching messages. There is a general perception that "disks are slow" which make people skeptical that a persistent structure can offer competitive performance. In fact disks are both much slower and much faster than people expect depending on how they are used; and a properly designed disk structure can often be as fast as the network.
 
 A modern operating system provides read-ahead and write-behind techniques that prefectch data in large block multiples and group smaller logical writes into large physical writes. Modern operating systems have become increasingly aggressive in their use of main memory for disk caching.

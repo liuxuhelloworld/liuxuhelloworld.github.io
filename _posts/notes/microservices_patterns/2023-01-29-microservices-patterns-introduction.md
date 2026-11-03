@@ -1,7 +1,8 @@
 ---
 title: Introduction
+categories: ["读书笔记", "Microservices Patterns"]
+tags: ["microservices"]
 ---
-
 # Software Architecture
 The software architecture of a computing system is the set of structures needed to reason about the system, which comprise software elements, relations among them, and properties of both.
 

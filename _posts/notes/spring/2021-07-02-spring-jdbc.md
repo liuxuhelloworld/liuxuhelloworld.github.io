@@ -1,3 +1,9 @@
+---
+title: "Spring JDBC packages"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 # Spring JDBC packages
 Spring对JDBC的支持由以下几个包通力实现：
 - org.springframework.jdbc.core

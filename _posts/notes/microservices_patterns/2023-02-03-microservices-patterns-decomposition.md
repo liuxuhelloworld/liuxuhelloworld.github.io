@@ -1,7 +1,8 @@
 ---
 title: Decomposition
+categories: ["读书笔记", "Microservices Patterns"]
+tags: ["microservices"]
 ---
-
 A three-step process for decomposition:
 - Identify system operations
 - Identify services

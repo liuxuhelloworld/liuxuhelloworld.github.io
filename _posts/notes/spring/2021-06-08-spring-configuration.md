@@ -1,3 +1,9 @@
+---
+title: "A Short History"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 # A Short History
 早期Spring通过XML文件描述components and their relationship to other components. 
 ```xml

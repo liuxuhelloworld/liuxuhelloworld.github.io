@@ -1,7 +1,8 @@
 ---
 title: API Gateway
+categories: ["读书笔记", "Microservices Patterns"]
+tags: ["microservices"]
 ---
-
 One approach to API design is for clients to invoke the services directly. But this approach is rarely used in a microservice architecture because of the following drawbacks:
 - the fine-grained service APIs require clients to make multiple requests to retrieve the data they need, which is inefficient and can result in a poor user experience
 - the lack of encapsulation caused by clients knowing about each service and its API makes it difficult to change the architecture and the APIs

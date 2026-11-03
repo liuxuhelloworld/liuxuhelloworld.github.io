@@ -1,7 +1,8 @@
 ---
 title: What Is REST
+categories: ["读书笔记", "Others"]
+tags: ["others"]
 ---
-
 In the early days of web APIs, people spent a lot of time and effort figuring out how to implement the features of previous-generation distributed technologies like CORBA (Common Object Request Broker Architecture) and DCOM (Distributed Component Object Model) on top of HTTP. This led to technologies like SOAP (Simple Object Access Protocol) and WSDL (Web Services Description Language). Experience showed that these technologies were more complex, heavyweight, and brittle than was useful for most web APIs. The idea that replaced SOAP and WSDL was that you could use HTTP more directly with much less technology layered on top.
 
 REST (Representational State Transfer) is the name that has been given to the architectural style of HTTP itself, described by one of the leading authors of the HTTP specifications. HTTP is the reality, REST is a set of design ideas that shaped it. The importance of REST is that it helps us understand how to think about HTTP and its use.

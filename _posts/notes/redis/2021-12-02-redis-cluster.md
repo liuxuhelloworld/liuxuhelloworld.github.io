@@ -1,3 +1,9 @@
+---
+title: "Redis Cluster TCP ports"
+categories: ["读书笔记", "Redis (Remote Dictionary Server)"]
+tags: ["redis"]
+---
+
 Redis Cluster provides a way to run a Redis installation where data is automatically sharded across multiple Redis nodes. Redis Cluster also provides some degree of availability during partitions, in practical terms, the ability to continue operations when some nodes fail or are unable to communicate. However, the cluster will become unavailable in the event of larger failures (for example, when the majority of masters are unavailable).
 
 What do you get with Redis Cluster?

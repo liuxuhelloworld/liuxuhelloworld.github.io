@@ -1,7 +1,8 @@
 ---
 title: Query
+categories: ["读书笔记", "Microservices Patterns"]
+tags: ["microservices"]
 ---
-
 Writing queries in a microservice architecture is challenging. Queries often need to retrieve data that's scattered among the databases owned by multiple services.
 
 There are two different patterns for implementing query operations in a microservice architecture:

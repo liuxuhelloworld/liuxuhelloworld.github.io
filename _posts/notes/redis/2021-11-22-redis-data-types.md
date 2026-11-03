@@ -1,3 +1,9 @@
+---
+title: "Strings"
+categories: ["读书笔记", "Redis (Remote Dictionary Server)"]
+tags: ["redis"]
+---
+
 # Strings
 Redis strings store sequences of bytes, including text, serialized objects, and binary arrays.
 

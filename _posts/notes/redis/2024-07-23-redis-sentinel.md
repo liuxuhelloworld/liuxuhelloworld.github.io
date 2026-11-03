@@ -1,3 +1,9 @@
+---
+title: "Redis Sentinel is a distributed system"
+categories: ["读书笔记", "Redis (Remote Dictionary Server)"]
+tags: ["redis"]
+---
+
 Redis Sentinel provides high availability for Redis when not using Redis Cluster. It provides the following capabilities:
 - monitoring, Sentinel constantly checks if your master and replica instances are working as expected
 - notification, Sentinel can notify the system administrator, or other computer programs, via an API, that something is wrong with one of the monitored Redis instances

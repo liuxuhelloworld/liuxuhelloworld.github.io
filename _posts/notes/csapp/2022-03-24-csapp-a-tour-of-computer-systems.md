@@ -1,7 +1,8 @@
 ---
 title: A Tour of Computer Systems
+categories: ["读书笔记", "CSAPP"]
+tags: ["csapp"]
 ---
-
 All information in a system, including disk files, programs stored in memory, user data stored in memory, and data transferred across a network, is represented as a bunch of bits. The only thing that distinguishes different data objects is the context in which we view them.
 
 # Hardware Organization of a System

@@ -1,3 +1,9 @@
+---
+title: "Garbage Collection Overview"
+categories: ["读书笔记", "Java Performance"]
+tags: ["java"]
+---
+
 # Garbage Collection Overview
 One of the most attractive features of programming in Java is that developers needn't explicitly manage the life cycle of objects: objects are created when needed, and when the object is no longer in use, the JVM automatically frees the object.
 

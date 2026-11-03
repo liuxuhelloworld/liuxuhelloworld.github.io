@@ -1,3 +1,9 @@
+---
+title: "Inversion of Control"
+categories: ["读书笔记", "Spring"]
+tags: ["spring"]
+---
+
 # Inversion of Control
 IoC is a technique that externalizes the creation and management of component dependencies. The core of the Spring Framework is based on the principle of IoC.
 

@@ -1,7 +1,8 @@
 ---
 title: Learning to Play
+categories: ["读书笔记", "AI, A Guide for Thinking Humans"]
+tags: ["ai"]
 ---
-
 # Reinforcement Learning
 Operant conditioning inspired an important machine-learning approach called **reinforcement learning**. Reinforcement learning contrasts with the supervised-learning method: in its purest form, reinforcement learning requires no labeled training examples. Instead, an agent, the learning program, performs actions in an environment (usually a computer simulation) and occasionally receives rewards from the environment. These intermittent rewards are the only feedback the agent uses for learning.
 

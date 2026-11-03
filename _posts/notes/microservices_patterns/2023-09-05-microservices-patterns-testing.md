@@ -1,7 +1,8 @@
 ---
 title: Testing
+categories: ["读书笔记", "Microservices Patterns"]
+tags: ["microservices"]
 ---
-
 The goal of a test is to verify the behavior of the System Under Test (SUT). An SUT might be as small as a class or as large as an entire application.
 
 # The Challenge of Testing Microservices

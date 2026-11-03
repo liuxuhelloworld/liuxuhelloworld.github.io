@@ -1,3 +1,9 @@
+---
+title: "Redis"
+categories: ["读书笔记", "Redis (Remote Dictionary Server)"]
+tags: ["redis"]
+---
+
 # Redis
 ```sh
 redis-server

@@ -1,3 +1,9 @@
+---
+title: "Common Commands"
+categories: ["读书笔记", "Kafka"]
+tags: ["kafka"]
+---
+
 # Common Commands
 ```sh
 # generate a cluster UUID

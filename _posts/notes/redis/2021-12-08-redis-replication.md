@@ -1,3 +1,9 @@
+---
+title: "important facts about Redis replication:"
+categories: ["读书笔记", "Redis (Remote Dictionary Server)"]
+tags: ["redis"]
+---
+
 At the base of Redis replication there is a *leader follower* (master-replica) replication that is simple to use and configure. It allows replica Redis instances to be exact copies of master instances. The replica will automatically reconnect to the master every time the link breaks, and will attempt to be an exact copy of it regradless of what happens to the master.
 
 This system works using three main mechanisms:
