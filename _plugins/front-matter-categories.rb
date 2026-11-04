@@ -5,8 +5,10 @@ require "yaml"
 # Posts live in subdirectories such as _posts/notes/spring/, and Jekyll
 # turns those directory names into categories. Keep only the categories
 # written in front matter so the category pages stay 读书笔记 → 书名.
-Jekyll::Hooks.register :posts, :post_read do |post|
-  content = File.read(post.path)
+Jekyll::Hooks.register :documents, :post_read do |doc|
+  next unless doc.respond_to?(:collection) && doc.collection.label == "posts"
+
+  content = File.read(doc.path)
   next unless content.start_with?("---")
 
   yaml = content.split(/^---\s*$/, 3)[1]
@@ -14,6 +16,6 @@ Jekyll::Hooks.register :posts, :post_read do |post|
   next unless data["categories"]
 
   categories = Array(data["categories"])
-  post.data["categories"] = categories
-  post.instance_variable_set(:@categories, categories)
+  doc.data["categories"] = categories
+  doc.instance_variable_set(:@categories, categories)
 end
