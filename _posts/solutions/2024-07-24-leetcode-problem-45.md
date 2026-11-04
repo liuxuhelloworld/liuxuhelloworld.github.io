@@ -47,6 +47,4 @@ https://leetcode-cn.com/problems/jump-game-ii/
 	}
 ```
 
-<a id="problem_55"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/jump-game-ii/)

@@ -63,6 +63,4 @@ https://leetcode.cn/problems/median-of-two-sorted-arrays/
 	}
 ```
 
-<a id="problem_33"></a>
-
 [在 LeetCode 查看](https://leetcode.cn/problems/median-of-two-sorted-arrays/)

@@ -51,6 +51,4 @@ https://leetcode-cn.com/problems/zigzag-conversion/
     }
 ```
 
-<a id="problem_9"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/zigzag-conversion/)

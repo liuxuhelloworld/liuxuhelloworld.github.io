@@ -62,6 +62,4 @@ https://leetcode-cn.com/problems/find-first-and-last-position-of-element-in-sort
   }
 ```
 
-<a id="problem_81"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/find-first-and-last-position-of-element-in-sorted-array/)

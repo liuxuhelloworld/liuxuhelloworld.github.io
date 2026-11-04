@@ -60,6 +60,4 @@ https://leetcode-cn.com/problems/combination-sum/
   }
 ```
 
-<a id="problem_40"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/combination-sum/)

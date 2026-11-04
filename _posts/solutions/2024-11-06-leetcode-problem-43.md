@@ -113,6 +113,4 @@ https://leetcode.cn/problems/multiply-strings/
 	}
 ```
 
-<a id="problem_125"></a>
-
 [在 LeetCode 查看](https://leetcode.cn/problems/multiply-strings/)

@@ -10,7 +10,7 @@ source: "https://leetcode-cn.com/problems/longest-palindromic-substring/"
 # 问题5 最长回文子串 ★☆☆☆☆
 https://leetcode-cn.com/problems/longest-palindromic-substring/
 
-动态规划的解法见[问题5](2024-04-08-leetcode-dynamic-programming.md#problem_5)
+动态规划的解法见问题5
 
 我觉得所谓中心扩展解法就是暴力解法。。。，先以每个元素自身为中心左右扩展，再以相邻元素相等的组合为中心左右扩展。
 
@@ -55,7 +55,5 @@ https://leetcode-cn.com/problems/longest-palindromic-substring/
         return s.substring(i+1, j);
     }
 ```
-
-<a id="problem_6"></a>
 
 [在 LeetCode 查看](https://leetcode-cn.com/problems/longest-palindromic-substring/)

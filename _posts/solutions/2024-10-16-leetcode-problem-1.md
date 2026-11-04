@@ -29,6 +29,4 @@ https://leetcode.cn/problems/two-sum/
 	}
 ```
 
-<a id="problem_167"></a>
-
 [在 LeetCode 查看](https://leetcode.cn/problems/two-sum/)

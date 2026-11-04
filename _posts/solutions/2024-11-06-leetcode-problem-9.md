@@ -29,6 +29,4 @@ https://leetcode.cn/problems/palindrome-number/
 	}
 ```
 
-<a id="problem_43"></a>
-
 [在 LeetCode 查看](https://leetcode.cn/problems/palindrome-number/)

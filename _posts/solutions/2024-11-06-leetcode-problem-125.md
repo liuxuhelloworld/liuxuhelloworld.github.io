@@ -37,6 +37,4 @@ https://leetcode.cn/problems/valid-palindrome/
 	}
 ```
 
-<a id="problem_409"></a>
-
 [在 LeetCode 查看](https://leetcode.cn/problems/valid-palindrome/)

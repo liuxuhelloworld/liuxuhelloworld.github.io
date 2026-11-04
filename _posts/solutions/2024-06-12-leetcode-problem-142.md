@@ -28,6 +28,4 @@ https://leetcode-cn.com/problems/linked-list-cycle-ii/
 	}
 ```
 
-<a id="problem_445"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/linked-list-cycle-ii/)

@@ -57,6 +57,4 @@ https://leetcode-cn.com/problems/3sum-closest/
 	}
 ```
 
-<a id="problem_18"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/3sum-closest/)

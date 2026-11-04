@@ -51,6 +51,4 @@ https://leetcode-cn.com/problems/longest-palindrome/
 	}
 ```
 
-<a id="problem_415"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/longest-palindrome/)

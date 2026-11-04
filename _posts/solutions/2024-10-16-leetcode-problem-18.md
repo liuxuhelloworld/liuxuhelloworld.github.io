@@ -61,6 +61,4 @@ https://leetcode-cn.com/problems/4sum/
 	}
 ```
 
-<a id="problem_39"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/4sum/)

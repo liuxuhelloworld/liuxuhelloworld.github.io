@@ -30,6 +30,4 @@ https://leetcode-cn.com/problems/two-sum-ii-input-array-is-sorted/
 	}
 ```
 
-<a id="problem_15"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/two-sum-ii-input-array-is-sorted/)

@@ -41,6 +41,4 @@ https://leetcode-cn.com/problems/container-with-most-water/
     }
 ```
 
-<a id="problem_45"></a>
-
 [在 LeetCode 查看](https://leetcode-cn.com/problems/container-with-most-water/)

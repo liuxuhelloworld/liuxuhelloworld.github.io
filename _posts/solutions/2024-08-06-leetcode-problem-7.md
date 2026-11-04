@@ -42,6 +42,4 @@ https://leetcode.cn/problems/reverse-integer/
 	}
 ```
 
-<a id="problem_8"></a>
-
 [在 LeetCode 查看](https://leetcode.cn/problems/reverse-integer/)

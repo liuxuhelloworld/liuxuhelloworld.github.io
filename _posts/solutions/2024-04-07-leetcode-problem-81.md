@@ -54,6 +54,4 @@ https://leetcode.cn/problems/search-in-rotated-sorted-array-ii/
 	}
 ```
 
-<a id="problem_153"></a>
-
 [在 LeetCode 查看](https://leetcode.cn/problems/search-in-rotated-sorted-array-ii/)
