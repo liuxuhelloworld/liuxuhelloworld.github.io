@@ -2,6 +2,7 @@
 title: 算法题解
 icon: fas fa-code
 order: 2
+excerpt: 按题型整理的 LeetCode 题解。
 ---
 
 {% assign sols = site.categories["算法题解"] %}
