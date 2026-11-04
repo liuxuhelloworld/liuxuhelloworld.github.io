@@ -204,11 +204,11 @@ jstat -gcutil pid 1000
 ```
 
 # Throughput Garbage Collector Details
-![throughput-young-gc.png](/assets/images/Java/java-performance-throughput-young-GC.png)
+![throughput-young-gc.png](/assets/images/java_performance/java-performance-throughput-young-GC.png)
 
 A young collection occurs when eden has filled up. The young collection moves all objects out of eden: some are moved to one of the survivor spaces, and some are moved to the old generation. Of course, many objects are discarded because they are no longer referenced.
 
-![throughput-full-gc.png](/assets/images/Java/java-performance-throughput-full-GC.png)
+![throughput-full-gc.png](/assets/images/java_performance/java-performance-throughput-full-GC.png)
 
 The old collection frees everything out of the young generation. The only objects that remain in the old generation are those that have active references, and all of those objects have been compacted so that the beginning of the old generation is occupied, and the remainder is free.
 
@@ -232,11 +232,11 @@ CMS has three basic operations:
 - running a concurrent cycle to clean data out of the old generation
 - performing a full GC to compact the old generation, if necessary
 
-![cms-young-gc.png](/assets/images/Java/java-performance-CMS-young-GC.png)
+![cms-young-gc.png](/assets/images/java_performance/java-performance-CMS-young-GC.png)
 
 A CMS young collection is similar to a throughput young collection: data is moved from eden into the survivor space (and into the old generation if the survivor space fills up).
 
-![cms-concurrent-cycle.png](/assets/images/Java/java-performance-CMS-concurrent-cycle.png)
+![cms-concurrent-cycle.png](/assets/images/java_performance/java-performance-CMS-concurrent-cycle.png)
 
 CMS starts a concurrent cycle based on the occupancy of the heap. When it is sufficiently full, the background threads that cycle through the heap and remove objects are started. Notice that the old generation is not compacted: there are areas where objects are allocated, and free areas. When a young collection moves objects from the eden into the old generation, the JVM will attempt to use those free areas to hold the objects. Often these objects won't fit into one of the free areas, which is why after the CMS cycle, the high-water mark of the heap is larger.
 
@@ -284,15 +284,15 @@ G1 GC has four logical operations:
 - a mixed collection
 - if necessary, a full GC
 
-![G1-young-gc.png](/assets/images/Java/java-performance-G1-young-GC.png)
+![G1-young-gc.png](/assets/images/java_performance/java-performance-G1-young-GC.png)
 
 The G1 GC young collection is triggered when eden fills up. After the collection, eden is empty. At least one region is assigned to the survivor space, and some data has moved into the old generation.
 
-![G1-concurrent-cycle.png](/assets/images/Java/java-performance-G1-concurrent-cycle.png)
+![G1-concurrent-cycle.png](/assets/images/java_performance/java-performance-G1-concurrent-cycle.png)
 
 The G1 GC concurrent cycle has several phases, some of which stop the application threads, and some of which do not. Up to this point, all G1 GC has really done is to identify old regions that are mostly garbage and can be recliamed.
 
-![G1-mixed-gc.png](/assets/images/Java/java-performance-G1-mixed-GC.png)
+![G1-mixed-gc.png](/assets/images/java_performance/java-performance-G1-mixed-GC.png)
 
 Mixed collection are called *mixed* because they perform the normal young collection but also collect some of the marked regions from the background scan. This is how G1 GC compacts the old generation, moving the objects like this is essentially compacting the heap as G1 GC goes along.
 

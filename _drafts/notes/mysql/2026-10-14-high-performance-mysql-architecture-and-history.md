@@ -42,3 +42,5 @@ Consistency: the database should always move from one consistent state to the ne
 Isolation: the results of a transaction are **usually** invisible to other transactions until the transaction is complete.
 
 Durability: once committed, a transaction's changes are permanent. This means the changes must be recorded such that data won't be lost in a system crash. Durability is a slightly fuzzy concept, however, because there are usually many levels. Some durability strategies provide a stronger safety guarantee than others, and nothing is ever 100% durable (if the database itself were truly durable, then how could backups increase durability?).
+
+An ACID-compliant database server has to do all sorts of complicated things you might not realize to provide ACID guarantees. A database server with ACID transactions also generally requires more CPU power, memory, and disk space than one without them.
