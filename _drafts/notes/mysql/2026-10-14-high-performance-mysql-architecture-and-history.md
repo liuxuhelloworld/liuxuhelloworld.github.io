@@ -35,4 +35,10 @@ A transaction is a group of SQL queries that are treated *atomically*, as a sing
 
 Transactions aren't enough unless the system passes the *ACID test*. ACID stands for Atomicity, Consistency, Isolation, and Durability. These are tightly related criteria that a well-behaved transaction processing system must meet.
 
-Atomicity: a transaction must function as a single indivisible unit of work so that the entire transaction is either applied or rolled back. When transaction 
+Atomicity: a transaction must function as a single indivisible unit of work so that the entire transaction is either applied or rolled back. When transactions are atomic, there is no such thing as a partially completed transaction. It is all or nothing.
+
+Consistency: the database should always move from one consistent state to the next.
+
+Isolation: the results of a transaction are **usually** invisible to other transactions until the transaction is complete.
+
+Durability: once committed, a transaction's changes are permanent. This means the changes must be recorded such that data won't be lost in a system crash. Durability is a slightly fuzzy concept, however, because there are usually many levels. Some durability strategies provide a stronger safety guarantee than others, and nothing is ever 100% durable (if the database itself were truly durable, then how could backups increase durability?).
